@@ -13,7 +13,7 @@ Working toward roles in Data, AI engineering, AI security and security analysis.
 
 ## Background
 - MSc Computer Science, University of Ghana
--Bsc Computer Science, Kwame Nkrumah University of Science and Technology(KNUST)
+- Bsc Computer Science, Kwame Nkrumah University of Science and Technology(KNUST)
 - AWS Certified Cloud Practitioner
 - IT & Administrative Manager (since 2022)
 - Founder, E7 Technology Solutions
